@@ -92,7 +92,16 @@ nav:
   - Programación y calendario: programacion.md
   - Alcance y currículo: objetivos_y_alcance.md
   - Bloques:
-      - B01 · Fundamentos: bloques/B01_fundamentos/index.md
+      - B01 · Fundamentos:
+          - Índice: bloques/B01_fundamentos/index.md
+          - S01 · Fundamentos, tokens y contexto: bloques/B01_fundamentos/sesion01_fundamentos_llm.md
+          - S01 · Notebook: bloques/B01_fundamentos/sesion01_fundamentos_llm.ipynb
+          - S02 · Transformer: bloques/B01_fundamentos/sesion02_transformer.md
+          - S02 · Notebook: bloques/B01_fundamentos/sesion02_transformer.ipynb
+          - S03 · APIs: bloques/B01_fundamentos/sesion03_apis_llm.md
+          - S03 · Notebook: bloques/B01_fundamentos/sesion03_apis_llm.ipynb
+          - S04 · Prompt engineering: bloques/B01_fundamentos/sesion04_prompting.md
+          - S04 · Notebook: bloques/B01_fundamentos/sesion04_prompting.ipynb
       - B02 · Técnicas: bloques/B02_tecnicas/index.md
       - B03 · Interfaces y producción: bloques/B03_interfaces_produccion/index.md
       - B04 · Avanzado y proyecto: bloques/B04_avanzado_proyecto/index.md

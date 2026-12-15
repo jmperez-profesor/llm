@@ -80,6 +80,7 @@ PROPUESTAS_MEJORA.md          informe final
 
 - 2026-12-15: creado el scaffolding independiente de MIA y HF, con cuatro bloques y 14 sesiones provisionales.
 - 2026-12-15: confirmada la adscripción curricular a 5071 MIA y 5073 PIA; actualizado `curriculo.yml`, `PLAN.md`, `FUENTES.md` y la documentación visible.
+- 2026-12-15: iniciado B01; creadas cuatro fichas Markdown y cuatro notebooks base, con enlaces en navegación y web.
 
 ## Próximo paso
 

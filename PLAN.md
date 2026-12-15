@@ -55,10 +55,10 @@ La relación concreta con criterios de evaluación queda pendiente de completar 
 
 | Nº | Título provisional | Notebook | Estado |
 |---:|---|---|---|
-| 1 | Qué es un LLM: evolución, tokens y contexto | Pendiente | Planificada |
-| 2 | El Transformer por dentro | Pendiente | Planificada |
-| 3 | Uso de LLMs mediante API | Pendiente | Planificada |
-| 4 | Prompt engineering | Pendiente | Planificada |
+| 1 | Qué es un LLM: evolución, tokens y contexto | Creado | Borrador |
+| 2 | El Transformer por dentro | Creado | Borrador |
+| 3 | Uso de LLMs mediante API | Creado | Borrador |
+| 4 | Prompt engineering | Creado | Borrador |
 | 5 | Embeddings y búsqueda semántica | Pendiente | Planificada |
 | 6 | RAG: recuperación aumentada | Pendiente | Planificada |
 | 7 | Fine-tuning y adaptación eficiente | Pendiente | Planificada |
@@ -149,6 +149,7 @@ Este proyecto no importa ficheros ni dependencias de `/home/jmperez/Documentos/m
 - 2026-12-15: se confirma la adscripción del bloque a 5071 MIA como módulo principal y 5073 PIA como módulo de aplicación; eje curricular MIA RA2/RA3 y PIA RA2/RA3.
 - 2026-12-15: configurado el repositorio `jmperez-profesor/llm`, GitHub Pages, edición y botones de Colab/descarga en `mkdocs.yml`.
 - 2026-12-15: incorporado el calendario de las 14 sesiones del 07/04/2027 al 26/05/2027; S08 desplazada al 05/05 por el festivo/no lectivo del 03/05.
+- 2026-12-15: creadas las fichas y notebooks base de B01 (S01-S04), con prácticas sin claves y FAQ profesionales.
 - 2026-12-15: creada la portada curricular, la página de programación y los índices visibles de los cuatro bloques.
 
 ## 11. Próximos pasos
