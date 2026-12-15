@@ -1,0 +1,100 @@
+site_name: LLM — Apuntes y prácticas
+site_description: Materiales docentes sobre Large Language Models para el Curso de Especialización en Inteligencia Artificial y Big Data.
+site_author: José Manuel Pérez Torres
+repo_url: https://github.com/jmperez-profesor/llm
+site_url: https://jmperez-profesor.github.io/llm/
+
+edit_uri: edit/main/docs
+use_directory_urls: false
+
+extra:
+  colab:
+    user: jmperez-profesor
+    repo: llm
+    branch: main
+  raw_base: https://raw.githubusercontent.com/jmperez-profesor/llm/main
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Modo claro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Modo oscuro
+  features:
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - header.autohide
+
+plugins:
+  - search
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      zoomable: true
+  - minify:
+      minify_html: true
+  - redirects
+  - git-revision-date-localized:
+      enable_creation_date: true
+      fallback_to_build_date: true
+      type: date
+  - mkdocs-jupyter:
+      include_source: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - assets/js/init.js
+
+extra_css:
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.css
+
+hooks:
+  - hooks.py
+
+nav:
+  - Inicio: index.md
+  - Programación y calendario: programacion.md
+  - Alcance y currículo: objetivos_y_alcance.md
+  - Bloques:
+      - B01 · Fundamentos: bloques/B01_fundamentos/index.md
+      - B02 · Técnicas: bloques/B02_tecnicas/index.md
+      - B03 · Interfaces y producción: bloques/B03_interfaces_produccion/index.md
+      - B04 · Avanzado y proyecto: bloques/B04_avanzado_proyecto/index.md
+  - Evaluación:
+      - Índice: evaluacion/index.md

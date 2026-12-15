@@ -1,0 +1,128 @@
+# Datos curriculares del bloque LLM. La adscripción concreta de cada sesión a CE
+# debe completarse con la programación oficial del centro.
+proyecto:
+  curso: "2026-2027"
+  comunidad: "Comunitat Valenciana"
+  profesor: "José Manuel Pérez Torres"
+  sesiones: 14
+  duracion_sesion_minutos: 120
+  periodo: "abril-mayo de 2027"
+
+adscripcion:
+  modalidad: "bloque transversal de LLM"
+  modulo_principal:
+    codigo: "5071"
+    nombre: "Modelos de Inteligencia Artificial"
+    abreviatura: "MIA"
+    ra_principales: [RA2, RA3]
+    ra_contextuales: [RA1, RA6]
+  modulo_de_aplicacion:
+    codigo: "5073"
+    nombre: "Programación de Inteligencia Artificial"
+    abreviatura: "PIA"
+    ra_principales: [RA2, RA3]
+  observacion: >-
+    Las sesiones se organizan como un bloque especializado en LLM dentro de MIA,
+    con prácticas de desarrollo e integración coordinadas curricularmente con PIA.
+
+modulos:
+  - codigo: "5071"
+    nombre: "Modelos de Inteligencia Artificial"
+    abreviatura: "MIA"
+    ra:
+      - id: RA1
+        enunciado: "Caracteriza sistemas de Inteligencia Artificial relacionándolos con la mejora de la eficiencia operativa de las organizaciones y empresas."
+      - id: RA2
+        enunciado: "Utiliza modelos de sistemas de Inteligencia Artificial implementando sistemas de resolución de problemas."
+      - id: RA3
+        enunciado: "Relaciona el procesamiento de lenguaje natural con sus aplicaciones determinando su potencial e identificando sus limitaciones."
+      - id: RA6
+        enunciado: "Aplica principios legales y éticos al desarrollo de la Inteligencia Artificial integrándolos como parte del proceso."
+  - codigo: "5073"
+    nombre: "Programación de Inteligencia Artificial"
+    abreviatura: "PIA"
+    ra:
+      - id: RA2
+        enunciado: "Desarrolla aplicaciones de Inteligencia Artificial utilizando entornos de modelado."
+      - id: RA3
+        enunciado: "Evalúa las mejoras en los negocios integrando convergencia tecnológica."
+
+relacion_sesiones:
+  - sesiones: [1, 2]
+    principal: "5071/RA3"
+    secundarios: ["5071/RA1"]
+  - sesiones: [3, 4]
+    principal: "5071/RA3"
+    secundarios: ["5071/RA2", "5073/RA2"]
+  - sesiones: [5, 6, 7, 8, 9]
+    principal: "5071/RA2"
+    secundarios: ["5071/RA3", "5073/RA2"]
+  - sesiones: [10, 11]
+    principal: "5073/RA2"
+    secundarios: ["5071/RA2", "5073/RA3"]
+  - sesiones: [12]
+    principal: "5071/RA3"
+    secundarios: ["5071/RA6", "5073/RA3"]
+  - sesiones: [13]
+    principal: "5071/RA2"
+    secundarios: ["5071/RA3", "5073/RA2"]
+  - sesiones: [14]
+    principal: "5073/RA2"
+    secundarios: ["5073/RA3", "5071/RA2", "5071/RA6"]
+
+# Calendario real del curso 2026-2027 (referencia; verificado en DOGV 2026/24495,
+# Resolución SAE 15/07/2026: docencia 01/10/2026 → 18/06/2027 máx.).
+# Festivos/vacaciones del centro; para nuestras sesiones (lun/mié) ver PLAN.md §4.
+calendario:
+  inicio_docencia: 2026-10-01
+  fin_curso_centro: 2027-05-28
+  fin_maximo_legal: 2027-06-18
+  dias_clase: [lunes, miércoles, viernes] # Los viernes son para RA7 (otros docentes)
+  horas_semanales_curso: 20
+  vacaciones:
+    navidad: [2026-12-23, 2027-01-06]
+    pascua: [2027-03-24, 2027-04-05]
+  festivos:
+    - {fecha: 2026-10-09, dia: viernes, afecta: false} # Día de la Comunitat Valenciana (viernes: RA7)
+    - {fecha: 2026-10-12, dia: lunes, afecta: true}    # Fiesta Nacional de España
+    - {fecha: 2026-12-07, dia: lunes, afecta: true}    # No lectivo en Elche
+    - {fecha: 2026-12-08, dia: martes, afecta: false}  # Día de la Constitución Española
+    - {fecha: 2027-03-19, dia: viernes, afecta: false} # San José (viernes: RA7)
+    - {fecha: 2027-05-03, dia: lunes, afecta: true}    # No lectivo Elche 
+  horario_modulo:
+    confirmado: true
+    sesiones_por_semana: 2
+    dias: [lunes, miércoles]
+    duracion_sesion: 2h
+    nota: >-
+      El módulo 5071 se imparte en 2 sesiones semanales de 2 h (lunes y miércoles).
+      Las 4 h del viernes corresponden al proyecto intermodular RA7 (otros docentes).
+  sesiones_llm:
+    - {id: 1, fecha: 2027-04-07, dia: miércoles, bloque: B01}
+    - {id: 2, fecha: 2027-04-12, dia: lunes, bloque: B01}
+    - {id: 3, fecha: 2027-04-14, dia: miércoles, bloque: B01}
+    - {id: 4, fecha: 2027-04-19, dia: lunes, bloque: B01}
+    - {id: 5, fecha: 2027-04-21, dia: miércoles, bloque: B02}
+    - {id: 6, fecha: 2027-04-26, dia: lunes, bloque: B02}
+    - {id: 7, fecha: 2027-04-28, dia: miércoles, bloque: B02}
+    - {id: 8, fecha: 2027-05-05, dia: miércoles, bloque: B02, nota: "Desplazada desde el lunes 3 de mayo no lectivo"}
+    - {id: 9, fecha: 2027-05-10, dia: lunes, bloque: B02}
+    - {id: 10, fecha: 2027-05-12, dia: miércoles, bloque: B03}
+    - {id: 11, fecha: 2027-05-17, dia: lunes, bloque: B03}
+    - {id: 12, fecha: 2027-05-19, dia: miércoles, bloque: B03}
+    - {id: 13, fecha: 2027-05-24, dia: lunes, bloque: B04}
+    - {id: 14, fecha: 2027-05-26, dia: miércoles, bloque: B04}
+
+bloques:
+  - id: B01
+    nombre: Fundamentos de los LLM
+    sesiones: [1, 2, 3, 4]
+  - id: B02
+    nombre: Técnicas para aplicaciones LLM
+    sesiones: [5, 6, 7, 8, 9]
+  - id: B03
+    nombre: Interfaces y producción
+    sesiones: [10, 11, 12]
+  - id: B04
+    nombre: Multimodalidad y proyecto
+    sesiones: [13, 14]
