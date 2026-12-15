@@ -74,6 +74,48 @@ La asignación concreta de criterios de evaluación a cada sesión queda pendien
 - Sesiones: S01, S02, S07, S13
 - Uso: tokenizadores, modelos y adaptación
 
+### TEC-013 — Hugging Face Tokenizers
+
+- Tipo: documentación oficial de biblioteca
+- URL: https://huggingface.co/docs/tokenizers/
+- Fecha de consulta: 2026-12-15
+- Sesiones: S01, S02
+- Uso: tokenización subword, vocabulario y alineación entre texto y tokens
+
+### TEC-014 — Attention Is All You Need
+
+- Tipo: artículo científico primario
+- Autores: Ashish Vaswani et al.
+- Año: 2017
+- URL: https://arxiv.org/abs/1706.03762
+- Fecha de consulta: 2026-12-15
+- Sesiones: S02
+- Uso: referencia original de la arquitectura Transformer y atención escalada
+
+### TEC-015 — OpenAI API: documentación de generación
+
+- Tipo: documentación oficial de proveedor
+- URL: https://developers.openai.com/api/docs/guides/text
+- Fecha de consulta: 2026-12-15
+- Sesiones: S03, S04
+- Uso: ejemplo de API; comprobar parámetros y modelos disponibles antes de clase
+
+### TEC-016 — Anthropic: prompting
+
+- Tipo: documentación oficial de proveedor
+- URL: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Fecha de consulta: 2026-12-15
+- Sesiones: S03, S04
+- Uso: técnicas de prompting; comprobar vigencia antes de clase
+
+### TEC-017 — Mistral: capacidades de API
+
+- Tipo: documentación oficial de proveedor
+- URL: https://docs.mistral.ai/
+- Fecha de consulta: 2026-12-15
+- Sesiones: S03, S04
+- Uso: comparar capacidades, parámetros y tool calling; comprobar vigencia antes de clase
+
 ### TEC-005 — LangChain
 
 - Tipo: documentación oficial de biblioteca

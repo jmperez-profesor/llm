@@ -9,7 +9,7 @@ La unidad mínima de planificación es una sesión de 2 horas. Este proyecto es 
 ## Estado actual
 
 - Fase: scaffolding y gobierno creados.
-- Contenido de las 14 sesiones: pendiente.
+- Contenido de B01 S01-S04 desarrollado como borrador revisado; B02-B04 pendiente.
 - Adscripción curricular confirmada: 5071 MIA como módulo principal y 5073 PIA como módulo de aplicación.
 - Eje curricular provisional: MIA RA2/RA3 y PIA RA2/RA3; criterios concretos pendientes.
 - Calendario de las 14 sesiones: confirmado del 07/04/2027 al 26/05/2027; horario concreto pendiente.
@@ -81,6 +81,7 @@ PROPUESTAS_MEJORA.md          informe final
 - 2026-12-15: creado el scaffolding independiente de MIA y HF, con cuatro bloques y 14 sesiones provisionales.
 - 2026-12-15: confirmada la adscripción curricular a 5071 MIA y 5073 PIA; actualizado `curriculo.yml`, `PLAN.md`, `FUENTES.md` y la documentación visible.
 - 2026-12-15: iniciado B01; creadas cuatro fichas Markdown y cuatro notebooks base, con enlaces en navegación y web.
+- 2026-12-15: ampliado B01 con apuntes, ejercicios y soluciones orientativas; los cuatro notebooks se ejecutan sin errores.
 
 ## Próximo paso
 

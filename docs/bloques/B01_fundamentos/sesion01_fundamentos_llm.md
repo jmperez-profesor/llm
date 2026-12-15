@@ -42,6 +42,67 @@ Al finalizar la sesión, el alumnado será capaz de:
 - Ventana de contexto, entrada, salida y conversación.
 - Inferencia, latencia y coste.
 
+## Apuntes
+
+### 1. Un modelo de lenguaje predice continuaciones
+
+Un modelo de lenguaje asigna probabilidades a secuencias. En generación autoregresiva estima el siguiente token a partir del prefijo disponible:
+
+\[P(x_1,\ldots,x_n)=\prod_{t=1}^{n}P(x_t\mid x_1,\ldots,x_{t-1})\]
+
+El modelo no consulta una base de datos de frases para copiar la respuesta: calcula una distribución y selecciona tokens sucesivos. La selección puede ser determinista o estocástica. Que una continuación sea probable no garantiza que sea cierta, útil o adecuada.
+
+### 2. Del recuento local al Transformer
+
+| Etapa | Idea | Ventaja | Límite didáctico importante |
+|---|---|---|---|
+| N-gramas | Estimar el siguiente elemento a partir de los últimos *n−1* | Sencillos, rápidos y explicables | Contexto corto; combinaciones no observadas reciben poca probabilidad |
+| RNN/LSTM | Mantener un estado que se actualiza al recorrer la secuencia | Modelan orden y contexto secuencial | El cálculo es secuencial; las dependencias largas y el entrenamiento son difíciles |
+| Transformer | Relacionar posiciones mediante atención | Entrena paralelizando posiciones y modela dependencias flexibles | La atención completa tiene coste cuadrático respecto a la longitud; requiere muchos datos y cómputo |
+| LLM | Escalar un modelo de lenguaje y adaptarlo para interacción/instrucciones | Amplia capacidad de transferencia y generación | Puede alucinar, sesgarse y variar; exige evaluación y controles externos |
+
+El Transformer no equivale por sí solo a «inteligencia general». El resultado también depende de datos, objetivo de entrenamiento, arquitectura, tamaño, ajuste posterior, herramientas y evaluación.
+
+### 3. Tokenización: texto visible y unidades del modelo
+
+Un token es una entrada del vocabulario aprendido por el tokenizador. Puede corresponder a una palabra frecuente, una subcadena, puntuación, un espacio, un símbolo o una unidad de código. El texto se convierte a identificadores enteros; una capa de embeddings los transforma después en vectores.
+
+```text
+texto UTF-8 → tokenizador → [id₁, id₂, …, idₙ] → embeddings → red neuronal
+```
+
+Los tokenizadores suelen equilibrar vocabulario y longitud mediante subpalabras (por ejemplo, BPE o SentencePiece). El diseño concreto depende del modelo. Por eso `len(texto.split())` cuenta palabras aproximadas, **no** tokens. Emojis, nombres propios, errores ortográficos, español y código pueden fragmentarse de maneras poco intuitivas.
+
+### 4. Ventana de contexto y presupuesto
+
+La ventana de contexto es el máximo de tokens que el modelo puede atender en una llamada o secuencia. El presupuesto utilizable se reparte entre instrucciones, historial, documentos recuperados y salida reservada. En chats con herramientas se añaden mensajes y resultados de herramientas. Los límites y reglas de conteo varían por modelo/proveedor: siempre se consulta la ficha vigente y se mide con el tokenizador pertinente.
+
+Una ventana grande no significa memoria persistente ni atención perfecta a cada dato. El sistema puede perder detalles, dar más peso a ciertas posiciones o no recuperar con precisión información enterrada. RAG y resúmenes gestionan el contexto, no lo amplían mágicamente.
+
+### 5. Coste y eficiencia
+
+El coste de una llamada hospedada suele depender de tokens de entrada y salida, modelo y condiciones del proveedor; también importan latencia, caché, reintentos y herramientas. En local aparecen otros costes: GPU/CPU, memoria, energía, operación y mantenimiento. Para comparar alternativas, medir una tarea representativa y registrar calidad además de coste.
+
+## Ejemplo resuelto · ¿Cabe el manual en el prompt?
+
+Una petición dispone de 8.000 tokens; se reservan 1.200 para instrucciones e historial y 1.000 para la respuesta. El espacio máximo teórico para documentos es `8.000 − 1.200 − 1.000 = 5.800` tokens. En producción se deja margen para mensajes de control, formato y variación del conteo. Si el manual supera ese presupuesto, se recuperan fragmentos relevantes o se resume con evaluación; no se trunca a ciegas.
+
+## Ejercicios
+
+1. **Conceptual:** explica por qué un modelo de n-gramas tiene un problema con una frase nueva aunque sus palabras sean conocidas.
+2. **Comparación:** completa la tabla de n-gramas, RNN y Transformer con una tarea donde cada enfoque sea útil o insuficiente.
+3. **Tokens:** en el notebook compara palabras, caracteres y estimación didáctica para `¿Re-leeremos el archivo README.md? 🚀`. Explica por qué la estimación no representa a un proveedor.
+4. **Presupuesto:** tienes un límite de 16.000 tokens, con 900 instrucciones, 3.600 historial y salida reservada de 1.500. Calcula el presupuesto documental; propone margen operativo del 10 % del límite.
+5. **Decisión profesional:** elige entre enviar un documento completo, dividirlo o recuperar fragmentos para una consulta sobre una cláusula específica. Justifica por relevancia, coste y riesgo de omisión.
+
+### Soluciones orientativas
+
+1. El modelo solo combina ventanas de longitud limitada y puede asignar probabilidad nula o muy baja a una secuencia no vista; suavizado ayuda, pero no crea una representación general del significado.
+2. No hay un ganador universal. N-gramas sirven como baseline interpretable; RNN modela secuencia pero ejecuta pasos encadenados; Transformer permite atención paralela en entrenamiento y dependencias flexibles, a coste computacional.
+3. `split()` cuenta fragmentos separados por espacio, no tokens de un vocabulario subword; signos, emoji y código pueden dividirse distinto según tokenizador.
+4. Presupuesto documental bruto: 10.000 tokens. Margen: 1.600. Presupuesto recomendado: 8.400 tokens.
+5. Para una cláusula concreta, recuperación de fragmentos con metadatos y referencia a origen suele reducir coste y ruido; debe comprobarse que la recuperación no omitió la cláusula relevante.
+
 ### Procedimientos
 
 - Tokenizar textos en español y código.
@@ -74,7 +135,7 @@ Al finalizar la sesión, el alumnado será capaz de:
 ## Materiales y recursos
 
 - `curriculo.yml` y [programación del bloque](../../programacion.md).
-- Documentación de tokenizadores, que se concretará en la versión técnica del notebook.
+- Documentación oficial del tokenizador del modelo elegido; enlace versionado en `FUENTES.md`.
 - Python 3.11+.
 
 ## Evaluación
@@ -110,3 +171,9 @@ En esta sesión no se envían datos a servicios externos. Se introduce el princi
 
 ??? question "¿Un LLM comprende el texto como una persona?"
     Produce representaciones y predicciones muy sofisticadas, pero no debe asumirse comprensión humana, intención propia ni conocimiento garantizado de la realidad.
+
+??? question "¿Una ventana de contexto de un millón de tokens equivale a memoria fiable?"
+    No. Es un límite de entrada/procesamiento anunciado para una configuración concreta, no una garantía de que toda la información se use correctamente. Deben probarse recuperación, posición de la evidencia, calidad y coste.
+
+??? question "¿Por qué no puedo contar tokens con `split()`?"
+    Porque `split()` separa por espacios; el tokenizador del modelo usa un vocabulario y reglas de segmentación propias. La cifra sirve como aproximación pedagógica, no para estimar costes reales.
