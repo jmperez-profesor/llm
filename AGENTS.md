@@ -85,4 +85,4 @@ PROPUESTAS_MEJORA.md          informe final
 
 ## Próximo paso
 
-Confirmar repositorio, módulo/RA/CE, fechas y horario, política de reutilización de materiales y proveedor principal de APIs antes de redactar las sesiones.
+Continuar con B02. Consultar `docs/recursos/bibliografia_manning.md` como mapa de lecturas, comprobando en cada sesión el estado editorial y la vigencia de APIs/frameworks; volver a verificar los MEAP cerca de marzo de 2027.

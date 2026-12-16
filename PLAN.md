@@ -27,6 +27,7 @@
 | Contenido de sesiones | No iniciado |
 | Notebooks | No iniciados |
 | Evaluación y rúbricas | Estructura creada; contenido pendiente |
+| Revisión bibliográfica Manning | Hecha; ficha en `docs/recursos/bibliografia_manning.md` |
 
 ## 3. Alcance curricular
 
@@ -151,6 +152,7 @@ Este proyecto no importa ficheros ni dependencias de `/home/jmperez/Documentos/m
 - 2026-12-15: incorporado el calendario de las 14 sesiones del 07/04/2027 al 26/05/2027; S08 desplazada al 05/05 por el festivo/no lectivo del 03/05.
 - 2026-12-15: creadas las fichas y notebooks base de B01 (S01-S04), con prácticas sin claves y FAQ profesionales.
 - 2026-12-15: ampliado B01 con apuntes técnicos, ejercicios resueltos, prácticas guiadas y referencias oficiales consultadas; ejecutados correctamente los cuatro notebooks.
+- 2026-12-16: revisado el catálogo Manning (LLM, Generative AI y AI Agents); creada bibliografía crítica con encaje por sesión, estado MEAP y cautelas de vigencia/licencia.
 - 2026-12-15: creada la portada curricular, la página de programación y los índices visibles de los cuatro bloques.
 
 ## 11. Próximos pasos

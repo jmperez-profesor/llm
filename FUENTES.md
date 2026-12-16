@@ -179,6 +179,114 @@ La asignación concreta de criterios de evaluación a cada sesión queda pendien
 
 Estos materiales no se consideran incorporados hasta registrar su decisión de reutilización y su procedencia.
 
+## Bibliografía Manning revisada para el bloque LLM
+
+La evaluación comparativa, el mapeo por sesión y los estados editoriales consultados el **2026-12-16** están documentados en [`docs/recursos/bibliografia_manning.md`](docs/recursos/bibliografia_manning.md). El catálogo y las fichas individuales son referencias para selección didáctica; no se copia su contenido.
+
+### LIB-001 — Build a Large Language Model (From Scratch)
+
+- Autor: Sebastian Raschka
+- Editorial/ficha: https://www.manning.com/books/build-a-large-language-model-from-scratch
+- Uso: fundamentos, tokenización, Transformer, generación y fine-tuning.
+- Estado consultado: publicado (2024); la ficha indica traducción al español.
+
+### LIB-002 — Introduction to Generative AI, Second Edition
+
+- Autoras: Numa Dhamani y Maggie Engler
+- Editorial/ficha: https://www.manning.com/books/introduction-to-generative-ai-second-edition
+- Uso: lectura panorámica, impactos, riesgos, agentes y multimodalidad.
+- Estado consultado: publicado (diciembre de 2025).
+
+### LIB-003 — Generative AI in Action
+
+- Autor: Amit Bahree
+- Editorial/ficha: https://www.manning.com/books/generative-ai-in-action
+- Uso: aplicaciones, prompting, RAG, coste, alucinaciones y casos profesionales.
+- Estado consultado: publicado (2024); actualizar las referencias técnicas cambiantes.
+
+### LIB-004 — LLM Customization and Fine-Tuning
+
+- Autores: Amit Bahree y Weehyong Tok
+- Editorial/ficha: https://www.manning.com/books/llm-customization-and-fine-tuning
+- Uso: comparar prompting, RAG, LoRA/QLoRA, SFT, distilación y DPO.
+- Estado consultado: MEAP, capítulos disponibles; edición aún en desarrollo.
+
+### LIB-005 — Retrieval Augmented Generation, The Foundational Ideas
+
+- Autor: Ben Auffarth
+- Editorial/ficha: https://www.manning.com/books/retrieval-augmented-generation-the-foundational-ideas
+- Uso: fundamentos, taxonomía de fallos, variantes y evaluación de RAG.
+- Estado consultado: MEAP, capítulos completos disponibles; edición en desarrollo.
+
+### LIB-006 — Build an Advanced RAG Application (From Scratch)
+
+- Autor: Hamza Farooq
+- Editorial/ficha: https://www.manning.com/books/build-an-advanced-rag-application-from-scratch
+- Uso: proyecto práctico de RAG, búsqueda, reranking, evaluación y despliegue local.
+- Estado consultado: MEAP 7/8 capítulos; publicación estimada primavera de 2027.
+
+### LIB-007 — AI Agents in Action, Second Edition
+
+- Autor: Micheal Lanham
+- Editorial/ficha: https://www.manning.com/books/ai-agents-in-action-second-edition
+- Uso: agentes, herramientas, ReAct, trazas, RAG, evaluación y despliegue.
+- Estado consultado: publicado (junio de 2026); la ficha indica disponibilidad en español.
+
+### LIB-008 — Build an AI Agent (From Scratch)
+
+- Autores: Jungjun Hur y Younghee Song
+- Editorial/ficha: https://www.manning.com/books/build-an-ai-agent-from-scratch
+- Uso: arquitectura interna de agente, tool calling, RAG, memoria, MCP y evaluación.
+- Estado consultado: ficha de libro publicado.
+
+### LIB-009 — LLM Evaluation and Alignment, The Foundational Ideas
+
+- Autor: Han Lee
+- Editorial/ficha: https://www.manning.com/books/llm-evaluation-and-alignment-the-foundational-ideas
+- Uso: métricas, evaluación con jueces, alucinaciones, alineamiento y red teaming.
+- Estado consultado: MEAP con capítulos disponibles; publicación estimada marzo de 2027.
+
+### LIB-010 — Context Engineering
+
+- Autor: Boni García
+- Editorial/ficha: https://www.manning.com/books/context-engineering
+- Uso: contexto, RAG, estado, memoria y diseño de sistemas.
+- Estado consultado: MEAP aún inicial; publicación estimada enero de 2027. Revisar de nuevo.
+
+### LIB-011 — Agent Design Patterns
+
+- Autor: Peter Belcak
+- Editorial/ficha: https://www.manning.com/books/agent-design-patterns
+- Uso: patrones de diseño, fiabilidad, coste y control de agentes.
+- Estado consultado: MEAP 9/18 capítulos; publicación estimada marzo de 2027.
+
+### LIB-012 — Designing AI Agents
+
+- Autor: Jia Huang
+- Editorial/ficha: https://www.manning.com/books/designing-ai-agents
+- Uso: patrones, arquitectura y gobernanza de agentes.
+- Estado consultado: MEAP completo; publicación estimada primavera de 2027.
+
+### LIB-013 — LLMs in Production
+
+- Autores: Christopher Brousseau y Matthew Sharp
+- Editorial/ficha: https://www.manning.com/books/llms-in-production
+- Uso: LLMOps, costes, evaluación, hardware y despliegue.
+- Estado consultado: publicado (diciembre de 2024); revisar stack y dependencias.
+
+### LIB-014 — Self-Hosting LLMs at Scale
+
+- Autor: Arek Borucki
+- Editorial/ficha: https://www.manning.com/books/self-hosting-llms-at-scale
+- Uso: vLLM, Kubernetes, GPU, cuantización y operación de inferencia.
+- Estado consultado: MEAP 1/12 capítulos; publicación estimada verano de 2027, posterior al bloque.
+
+### Catálogo Manning
+
+- Large Language Models: https://www.manning.com/catalog/data-science/machine-learning/large-language-models
+- Generative AI: https://www.manning.com/catalog/data-science/deep-learning/generative-ai
+- AI Agents: https://www.manning.com/catalog/ai/ai-agents
+
 ## Normativa estatal
 
 ### F1 · RD 279/2021, de 20 de abril
